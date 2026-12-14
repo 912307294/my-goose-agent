@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# local database
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
